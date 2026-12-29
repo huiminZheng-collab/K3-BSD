@@ -1,0 +1,7 @@
+# Preserve the timestamped byte sequences across platforms.
+K3-Diagonal.pdf -text
+K3-Diagonal.typ -text
+check_diagonal.py -text
+SHA256SUMS -text
+*.tsq -text
+*.tsr -text
