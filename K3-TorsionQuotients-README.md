@@ -1,6 +1,6 @@
 # K3 Selmer groups as torsion quotients
 
-This working paper concerns the discrete Bloch–Kato Selmer group of the transcendental lattice T_p Br(X̄) over a number field. For any fixed K3 surface and all sufficiently large coefficient primes with good reduction of finite height at each place over p, one auxiliary abelian variety over the original field realizes all levels through a prescribed n. The proof uses [Finite height and the square modulus](https://github.com/huiminZheng-collab/K3-BSD/blob/main/K3-TorsionQuotients.pdf).
+This working paper concerns the discrete Bloch–Kato Selmer group of the transcendental lattice T_p Br(X̄) over a number field. For any fixed K3 surface and all sufficiently large coefficient primes with good reduction of finite height at each place over p, one auxiliary abelian variety over the original field realizes all levels through a prescribed n. The proof uses [Finite height and the square modulus](https://github.com/huiminZheng-collab/K3-BSD/blob/main/K3-FiniteHeight.pdf).
 
 ## Reading guide
 
